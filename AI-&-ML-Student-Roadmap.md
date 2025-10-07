@@ -100,7 +100,7 @@ A structured roadmap designed to guide learners through the essential stages of 
 
 ---
 
-**Author:** *[Your Name]*  
+**Author:** *Swashika.D*  
 **Last Updated:** *October 2025*  
 **Repository:** *swashika-dharmalingam*
 
